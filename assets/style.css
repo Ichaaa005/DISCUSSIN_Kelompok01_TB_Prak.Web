@@ -1,0 +1,91 @@
+/* Palet Warna DISCUSSIN */
+:root {
+    --navy-dark: #031C3A;
+    --blue-deep: #0E416B;
+    --blue-ocean: #005792;
+    --blue-muted: #6C9AB6;
+    --blue-ice: #B6CDE0;
+    --bg-soft: #F0F5F9;
+}
+
+/* Latar belakang halaman */
+body.bg-light {
+    background-color: var(--bg-soft) !important;
+    color: var(--navy-dark);
+}
+
+/* Navbar */
+.navbar.bg-primary {
+    background-color: var(--navy-dark) !important;
+}
+
+/* Tombol Utama */
+.btn-primary {
+    background-color: var(--blue-ocean) !important;
+    border-color: var(--blue-ocean) !important;
+    color: #fff !important;
+}
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--blue-deep) !important;
+    border-color: var(--blue-deep) !important;
+}
+
+/* Tombol Outline Primary (seperti Edit) */
+.btn-outline-primary {
+    color: var(--blue-ocean) !important;
+    border-color: var(--blue-ocean) !important;
+}
+.btn-outline-primary:hover {
+    background-color: var(--blue-ocean) !important;
+    color: #fff !important;
+}
+
+/* Tombol Putih di Navbar (seperti tombol Profil) */
+.navbar .btn-light {
+    background-color: var(--blue-ice) !important;
+    border-color: var(--blue-ice) !important;
+    color: var(--navy-dark) !important;
+}
+.navbar .btn-light:hover {
+    background-color: #fff !important;
+}
+
+/* Tombol Outline di Navbar (Logout) */
+.navbar .btn-outline-light {
+    border-color: var(--blue-muted) !important;
+    color: var(--blue-ice) !important;
+}
+.navbar .btn-outline-light:hover {
+    background-color: var(--blue-ocean) !important;
+    border-color: var(--blue-ocean) !important;
+    color: #fff !important;
+}
+
+/* Badge Mata Kuliah / Info */
+.badge.bg-info {
+    background-color: var(--blue-ice) !important;
+    color: var(--navy-dark) !important;
+}
+
+/* Badge Angkatan (Secondary) */
+.badge.bg-secondary {
+    background-color: var(--blue-muted) !important;
+    color: #fff !important;
+}
+
+/* Card & Shadow Halus */
+.card {
+    border-radius: 10px;
+    border: 1px solid rgba(182, 205, 224, 0.5) !important;
+}
+
+/* Judul Pertanyaan */
+.card-title a:hover {
+    color: var(--blue-ocean) !important;
+}
+
+/* Focus Form Input & Dropdown */
+.form-control:focus, .form-select:focus {
+    border-color: var(--blue-muted) !important;
+    box-shadow: 0 0 0 0.2rem rgba(108, 154, 182, 0.25) !important;
+}
